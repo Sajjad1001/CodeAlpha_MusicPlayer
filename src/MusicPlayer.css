@@ -1,0 +1,55 @@
+.music-player {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+  background: #1e1e2f;
+  color: white;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.music-player h2 {
+  margin-bottom: 5px;
+}
+
+.music-player p {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.progress-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.progress-section input {
+  flex: 1;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.volume-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.volume-section input {
+  flex: 1;
+}
